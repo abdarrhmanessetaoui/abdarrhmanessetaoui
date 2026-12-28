@@ -46,7 +46,7 @@ Full-stack developer passionate about building modern, responsive, and scalable 
 
 **AI Tools**
 
-<img src="https://cdn.simpleicons.org/claude" width="48" /> <img src="https://cdn.simpleicons.org/openai" width="48" /> <img src="https://cdn.simpleicons.org/googlegemini" width="48" /> <img src="https://cdn.simpleicons.org/cursor" width="48" /> <img src="https://cdn.simpleicons.org/elevenlabs" width="48" /> <img src="https://cdn.simpleicons.org/canva" width="48" />
+<img src="https://cdn.simpleicons.org/claude" width="48" /> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/openai.svg" width="48" /> <img src="https://cdn.simpleicons.org/googlegemini" width="48" /> <img src="https://cdn.simpleicons.org/cursor" width="48" /> <img src="https://cdn.simpleicons.org/elevenlabs" width="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="48" />
 
 </div>
 
