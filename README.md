@@ -48,6 +48,14 @@ Full-stack developer passionate about building modern, responsive, and scalable 
 
 ---
 
+## AI Tools
+
+<div align="center">
+  <img src="./media-generation-edit-first-image-exactly-keep-0-93b323fb-d912-4705-9a4d-c36267023f56.webp" alt="AI Tools" width="100%" />
+</div>
+
+---
+
 ## Featured Projects
 
 <div align="center">
